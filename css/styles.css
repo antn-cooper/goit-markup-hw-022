@@ -45,12 +45,12 @@ ul {
 }
 
 /* Navigation link styles */
-.header-nav-list {
+/* .header-nav-list {
   display: flex;
   gap: 40px;
   padding: 0;
   margin: 0;
-}
+} */
 .header-nav-link {
   line-height: 1.5;
   letter-spacing: 0.02em;
